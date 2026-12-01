@@ -199,3 +199,10 @@ body{background:#101010;color:#fff}
 @media(max-width:760px){
  .nav{background:#171717;border-color:rgba(255,255,255,.18)}
 }
+
+/* AI storytelling video samples */
+.ai-video-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0 20px}
+.ai-video-sample{min-width:0;margin:0;background:#fff;padding:8px;border:1px solid rgba(255,255,255,.14)}
+.ai-video-sample video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#111}
+.ai-video-sample p{margin:7px 2px 0;font-size:9px;letter-spacing:.14em;color:#252525;font-weight:700}
+@media(max-width:600px){.ai-video-gallery{gap:8px}.ai-video-sample{padding:5px}.ai-video-sample p{font-size:8px}}
