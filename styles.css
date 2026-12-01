@@ -89,3 +89,59 @@
 .comparison-image span{position:absolute;top:8px;left:8px;z-index:1;background:#211d1b;color:#f3eee6;padding:4px 6px;font-size:7px;letter-spacing:.1em}
 .comparison-image img{width:100%;height:100%;display:block;object-fit:contain}
 @media(max-width:760px){.work-comparison{grid-column:auto}.comparison-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:10px}.comparison-group-label{grid-column:span 1;font-size:8px}.comparison-image{height:175px}}
+
+
+/* Readability pass: slightly larger type and stronger text contrast */
+body{font-size:15.5px;line-height:1.78}
+.nav a{font-size:11px;color:#e4d9cf}
+.brand{font-size:11px}
+.eyebrow,.section-kicker{font-size:10px}
+.hero-intro{font-size:16px;line-height:1.85;color:#d5c9bf}
+.hero-note{font-size:9px;color:#b5a79c}
+.hero-bottom{font-size:9px;color:#a99c91}
+.intro-band p{font-size:11px}
+.about-copy{font-size:15px;line-height:1.85;color:#d0c4ba}
+.large-copy{font-size:23px}
+.under-link,.text-link{font-size:12px}
+.skills-strip{font-size:9px;color:#c0b2a6}
+.work-intro{font-size:14px;color:#d0c3b8;line-height:1.85}
+.visual-label{font-size:9px}
+.window-top,.window-foot{font-size:8px}
+.card-category{font-size:9px}
+.work-meta h3{font-size:23px}
+.card-desc{font-size:13px;line-height:1.85;color:#c4b7ac}
+.work-footnote{font-size:10px;color:#a99b90}
+.service-num{font-size:10px}
+.service-row h3{font-size:21px}
+.service-row p{font-size:13px;line-height:1.75;color:#c4b7ac}
+.experience-item h3{font-size:19px}
+.experience-item p{font-size:12px;color:#62564e}
+.experience-note{font-size:10px;color:#76685f}
+.contact-inner>p:not(.eyebrow){font-size:14px;line-height:1.8;color:#d0c3b8}
+.button{font-size:11px}
+.footer{font-size:9px}
+.tools-label{font-size:9px}
+.tool-chips span{font-size:11px}
+.video-showcase-heading>p{font-size:13px;color:#d0c3b8}
+.video-sample p{font-size:9px}
+@media(max-width:760px){
+ body{font-size:15px}
+ .nav a{font-size:12px}
+ .eyebrow,.section-kicker{font-size:10px}
+ .hero-intro{font-size:15px}
+ .hero-note,.hero-bottom{font-size:9px}
+ .about-copy{font-size:14px}
+ .large-copy{font-size:21px}
+ .skills-strip{font-size:9px;line-height:1.7}
+ .work-intro{font-size:13px}
+ .card-category{font-size:9px}
+ .work-meta h3{font-size:21px}
+ .card-desc{font-size:13px}
+ .service-row h3{font-size:20px}
+ .service-row p{font-size:13px}
+ .experience-item h3{font-size:18px}
+ .experience-item p{font-size:12px}
+ .contact-inner>p:not(.eyebrow){font-size:14px}
+ .tool-chips span{font-size:11px}
+ .footer{font-size:9px}
+}
