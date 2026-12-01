@@ -145,3 +145,57 @@ body{font-size:15.5px;line-height:1.78}
  .tool-chips span{font-size:11px}
  .footer{font-size:9px}
 }
+
+
+/* Black, white & pink theme refresh */
+:root{
+ --ink:#101010;
+ --ink-soft:#1b1b1b;
+ --paper:#ffffff;
+ --cream:#ffffff;
+ --pink:#f0b6c8;
+ --pink-deep:#d87598;
+ --muted:#b8b8b8;
+ --line:rgba(255,255,255,.18);
+}
+body{background:#101010;color:#fff}
+.site-header{background:rgba(16,16,16,.96);border-color:rgba(255,255,255,.18)}
+.nav a{color:#f0f0f0}
+.nav .nav-cta{border-color:#f0b6c8;color:#fff}
+.menu-toggle span{background:#fff}
+.eyebrow,.section-kicker{color:#f0b6c8}
+.hero-intro,.about-copy,.work-intro,.card-desc,.service-row p,.contact-inner>p:not(.eyebrow){color:#e2e2e2}
+.hero-note,.hero-bottom,.skills-strip,.work-footnote,.footer{color:#c8c8c8}
+.art-disc{background:#fff;color:#101010}
+.art-caption{color:#fff}
+.intro-band{background:#f0b6c8;color:#101010}
+.about-profile img{background:#fff}
+.work-section{background:#171717}
+.video-showcase{background:#0d0d0d;border-color:rgba(255,255,255,.2)}
+.visual-ai{background:#fff}
+.ai-window{background:#171717;color:#fff}
+.work-visual,.babyworld-gallery,.babyworld-sales-gallery,.balai-reviews-gallery,.balai-content-gallery,.comparison-gallery{background:#fff}
+.babyworld-image,.babyworld-sales-image,.balai-review-image,.balai-content-image,.comparison-image{background:#fff}
+.comparison-group-label,.babyworld-gallery .visual-label,.babyworld-sales-gallery .visual-label,.balai-reviews-gallery .visual-label,.balai-content-gallery .visual-label{color:#242424}
+.comparison-image span{background:#101010;color:#fff}
+.visual-sales{background:#fff;color:#101010}
+.sales-layout i{color:#d87598}
+.experience-section{background:#fff;color:#101010}
+.experience-section .section-kicker{color:#8d5368}
+.experience-section .kicker-rule{background:#dedede}
+.experience-grid h2{color:#101010}
+.experience-grid h2 em{color:#d87598}
+.experience-copy .large-copy{color:#242424}
+.experience-item{border-color:#e5e5e5}
+.experience-item h3{color:#101010}
+.experience-item p,.experience-note{color:#555}
+.contact-section{background:#101010}
+.footer{border-color:rgba(255,255,255,.18)}
+.tools-group{background:#191919;border-color:rgba(255,255,255,.2)}
+.tool-chips span{background:#fff;color:#101010;border-color:#ddd}
+.tools-label{color:#f0b6c8}
+.work-meta h3,.service-row h3{color:#fff}
+.experience-item h3{color:#101010}
+@media(max-width:760px){
+ .nav{background:#171717;border-color:rgba(255,255,255,.18)}
+}
