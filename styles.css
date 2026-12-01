@@ -206,3 +206,24 @@ body{background:#101010;color:#fff}
 .ai-video-sample video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#111}
 .ai-video-sample p{margin:7px 2px 0;font-size:9px;letter-spacing:.14em;color:#252525;font-weight:700}
 @media(max-width:600px){.ai-video-gallery{gap:8px}.ai-video-sample{padding:5px}.ai-video-sample p{font-size:8px}}
+
+/* Compact AI storytelling video layout */
+.ai-video-gallery{
+  grid-template-columns:repeat(2,minmax(0,132px));
+  justify-content:start;
+  gap:12px;
+  max-width:276px;
+  margin:16px 0 18px;
+}
+.ai-video-sample{padding:5px}
+.ai-video-sample video{
+  width:100%;
+  max-height:235px;
+  aspect-ratio:9/16;
+  object-fit:cover;
+}
+.ai-video-sample p{font-size:8px;letter-spacing:.1em}
+@media(max-width:600px){
+  .ai-video-gallery{grid-template-columns:repeat(2,minmax(0,112px));max-width:236px;gap:10px}
+  .ai-video-sample video{max-height:200px}
+}
