@@ -359,3 +359,20 @@ body{background:#101010;color:#fff}
   .hero-portrait::before{inset:0 0 30px 24px}
   .hero-portrait-frame img{max-height:480px}
 }
+
+
+/* Content strategy card — editorial, text-led, and image-free */
+.work-strategy{
+  padding:28px 0 30px;
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  background:linear-gradient(110deg,rgba(240,182,200,.055),transparent 58%);
+}
+.work-strategy .work-meta{padding-top:0}
+.work-strategy .work-meta h3{font-size:clamp(24px,3vw,34px);max-width:620px}
+.work-strategy .card-desc{max-width:700px;font-size:12px;line-height:1.9}
+@media(max-width:760px){
+  .work-strategy{padding:22px 0}
+  .work-strategy .work-meta h3{font-size:25px}
+  .work-strategy .card-desc{font-size:12px}
+}
