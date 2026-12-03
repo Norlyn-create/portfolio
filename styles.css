@@ -376,3 +376,51 @@ body{background:#101010;color:#fff}
   .work-strategy .work-meta h3{font-size:25px}
   .work-strategy .card-desc{font-size:12px}
 }
+
+
+/* Make Balai Makati feedback and content samples genuinely readable */
+.work-balai-reviews,
+.work-balai-content{
+  grid-column:span 2;
+}
+.balai-reviews-gallery,
+.balai-content-gallery{
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:14px;
+  padding:48px 18px 18px;
+}
+.balai-review-image,
+.balai-content-image{
+  height:clamp(230px,25vw,320px);
+  padding:8px;
+  background:#f3eee6;
+}
+.balai-review-image img,
+.balai-content-image img{
+  width:100%;
+  height:100%;
+  object-fit:contain;
+}
+.work-balai-reviews .card-desc,
+.work-balai-content .card-desc{
+  max-width:760px;
+  font-size:12px;
+  line-height:1.9;
+}
+@media(max-width:760px){
+  .work-balai-reviews,
+  .work-balai-content{
+    grid-column:span 1;
+  }
+  .balai-reviews-gallery,
+  .balai-content-gallery{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:10px;
+    padding:44px 10px 10px;
+  }
+  .balai-review-image,
+  .balai-content-image{
+    height:230px;
+    padding:6px;
+  }
+}
