@@ -227,3 +227,42 @@ body{background:#101010;color:#fff}
   .ai-video-gallery{grid-template-columns:repeat(2,minmax(0,112px));max-width:236px;gap:10px}
   .ai-video-sample video{max-height:200px}
 }
+
+
+/* Keep the AI storytelling cover balanced with the actual video samples */
+.work-feature .visual-ai{
+  height:220px;
+}
+.visual-ai .ai-window{
+  width:min(58%,520px);
+  height:72%;
+  padding:18px 24px;
+  box-shadow:10px 10px 0 #b9898d;
+}
+.visual-ai .window-top,
+.visual-ai .window-foot{
+  font-size:7px;
+}
+.visual-ai .ai-type{
+  font-size:clamp(30px,3.5vw,44px);
+}
+.visual-ai .visual-index{
+  font-size:44px;
+}
+@media(max-width:760px){
+  .work-feature .visual-ai{
+    height:185px;
+  }
+  .visual-ai .ai-window{
+    width:68%;
+    height:70%;
+    padding:13px 16px;
+    box-shadow:7px 7px 0 #b9898d;
+  }
+  .visual-ai .ai-type{
+    font-size:clamp(27px,8vw,36px);
+  }
+  .visual-ai .visual-index{
+    font-size:34px;
+  }
+}
