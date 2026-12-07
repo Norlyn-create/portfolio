@@ -541,3 +541,19 @@ body.lightbox-open{overflow:hidden}
   .work-lightbox-caption{font-size:9px}
 }
 @media(prefers-reduced-motion:reduce){.work-lightbox{transition:none}}
+
+
+/* Babyworld website project showcase */
+.work-website{grid-column:span 2}
+.website-preview-link{position:relative;display:block;overflow:hidden;background:#e9eee5;border:1px solid rgba(255,255,255,.14);text-decoration:none}
+.website-preview-link img{display:block;width:100%;height:clamp(240px,34vw,430px);object-fit:cover;object-position:top center;transition:transform .55s ease}
+.website-preview-link:hover img{transform:scale(1.025)}
+.website-preview-cta{position:absolute;right:18px;bottom:18px;padding:12px 17px;background:#f0b6c8;color:#101010;font-size:10px;font-weight:700;letter-spacing:.12em}
+.work-website .work-meta{padding-top:20px}
+.website-live-link{display:inline-flex;align-items:center;gap:12px;margin-top:16px;padding:12px 17px;border:1px solid #f0b6c8;color:#f0b6c8;text-decoration:none;font-size:10px;font-weight:700;letter-spacing:.13em;transition:background .2s ease,color .2s ease}
+.website-live-link:hover{background:#f0b6c8;color:#101010}
+@media(max-width:760px){
+ .work-website{grid-column:span 1}
+ .website-preview-link img{height:260px}
+ .website-preview-cta{right:10px;bottom:10px;padding:10px 12px;font-size:9px}
+}
