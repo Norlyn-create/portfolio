@@ -472,3 +472,72 @@ body{background:#101010;color:#fff}
     object-fit:contain;
   }
 }
+
+
+/* Work sample image zoom lightbox */
+#work .work-grid img,
+#work .babyworld-gallery img,
+#work .babyworld-sales-gallery img,
+#work .comparison-gallery img,
+#work .balai-reviews-gallery img,
+#work .balai-content-gallery img{
+  cursor:zoom-in;
+}
+.work-lightbox{
+  position:fixed;
+  inset:0;
+  z-index:9999;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:56px 24px 28px;
+  background:rgba(0,0,0,.94);
+  opacity:0;
+  visibility:hidden;
+  transition:opacity .22s ease,visibility .22s ease;
+}
+.work-lightbox.is-open{opacity:1;visibility:visible}
+.work-lightbox img{
+  display:block;
+  max-width:min(94vw,1400px);
+  max-height:88vh;
+  width:auto;
+  height:auto;
+  object-fit:contain;
+  box-shadow:0 18px 70px rgba(0,0,0,.5);
+}
+.work-lightbox-close{
+  position:absolute;
+  top:18px;
+  right:22px;
+  width:42px;
+  height:42px;
+  display:grid;
+  place-items:center;
+  border:1px solid rgba(255,255,255,.45);
+  border-radius:50%;
+  background:#171717;
+  color:#fff;
+  font:300 28px/1 var(--sans);
+  cursor:pointer;
+}
+.work-lightbox-close:hover{background:#f0b6c8;color:#101010;border-color:#f0b6c8}
+.work-lightbox-caption{
+  position:absolute;
+  left:20px;
+  right:20px;
+  bottom:12px;
+  margin:0;
+  color:#eee;
+  text-align:center;
+  font-size:10px;
+  letter-spacing:.08em;
+}
+body.lightbox-open{overflow:hidden}
+@media(max-width:600px){
+  .work-lightbox{padding:58px 10px 42px}
+  .work-lightbox img{max-width:96vw;max-height:84vh}
+  .work-lightbox-close{top:10px;right:12px;width:38px;height:38px}
+  .work-lightbox-caption{font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){.work-lightbox{transition:none}}
