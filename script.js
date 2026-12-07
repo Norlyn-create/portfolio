@@ -37,6 +37,7 @@ if (workSection) {
 
   workSection.querySelectorAll('.work-grid img').forEach(image => {
     image.addEventListener('click', () => {
+      if (image.closest('.website-preview-link')) return;
       lastFocusedElement = image;
       enlargedImage.src = image.currentSrc || image.src;
       enlargedImage.alt = image.alt || 'Portfolio work sample';
