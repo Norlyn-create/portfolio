@@ -557,3 +557,28 @@ body.lightbox-open{overflow:hidden}
  .website-preview-link img{height:260px}
  .website-preview-cta{right:10px;bottom:10px;padding:10px 12px;font-size:9px}
 }
+
+
+/* Dedicated Babyworld website project section */
+.website-project-section{
+  padding:100px 0 110px;
+  background:#191615;
+  border-top:1px solid rgba(243,238,230,.12);
+}
+.website-project-heading{max-width:720px;margin:0 auto 42px;text-align:center}
+.website-project-heading h2{font:500 clamp(38px,5vw,62px)/1.12 var(--serif);letter-spacing:-.035em;margin:16px 0;color:var(--paper)}
+.website-project-heading h2 em{color:var(--pink);font-weight:500}
+.website-project-intro{max-width:610px;margin:0 auto;color:#bfb2a7;font-size:13px;line-height:1.85}
+.website-project-card{max-width:960px;margin:0 auto}
+.website-project-card .website-preview-link{border:1px solid rgba(255,255,255,.16);box-shadow:0 24px 70px rgba(0,0,0,.25)}
+.website-project-card .website-preview-link img{height:clamp(280px,48vw,540px);object-fit:cover;object-position:top center}
+.website-project-details{padding:24px 4px 0}
+.website-project-details h3{font:500 28px var(--serif);margin:5px 0 8px;color:var(--paper)}
+.website-project-details .card-desc{max-width:680px;font-size:12px}
+@media(max-width:760px){
+ .website-project-section{padding:72px 0 78px}
+ .website-project-heading{margin-bottom:28px;text-align:left}
+ .website-project-intro{font-size:12px}
+ .website-project-card .website-preview-link img{height:280px}
+ .website-project-details h3{font-size:24px}
+}
